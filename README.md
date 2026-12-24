@@ -14,6 +14,7 @@ $$\text{Total Amount} = P + \text{SI}$$
 - **SI**: Simple Interest
 
 ## Inputs & Output
+##update
 
 - **Inputs:** `principal`, `rate`, `time`
 - **Output:** `simple_interest`, `total_amount`
